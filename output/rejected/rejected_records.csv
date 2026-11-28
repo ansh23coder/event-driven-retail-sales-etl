@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,region,rejection_reason
+ORD007,2026-11-04,,PROD07,USB Cable,Accessories,5,200,East,Missing customer ID
+ORD009,2026-11-05,CUST009,PROD09,Webcam,Electronics,-1,2500,North,Invalid quantity
+ORD010,2026-11-05,CUST010,PROD10,Tablet,Electronics,1,22000,South,Duplicate order ID
+ORD011,2026-11-06,CUST011,PROD11,,Furniture,2,3000,East,Missing product name
+ORD012,,CUST012,PROD12,Printer,Electronics,1,9500,West,Invalid order date

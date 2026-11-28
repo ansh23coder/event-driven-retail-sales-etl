@@ -1,0 +1,8 @@
+region,category,total_orders,total_quantity,total_revenue
+East,Accessories,1,1,1200
+North,Electronics,2,4,146000
+North,Furniture,1,1,8500
+South,Accessories,1,3,1500
+South,Electronics,1,1,22000
+South,Furniture,1,2,9000
+West,Electronics,2,4,27600
