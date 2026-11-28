@@ -1,0 +1,16 @@
+
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,region
+ORD001,2026-11-01,CUST001,PROD01,Laptop,Electronics,2,55000,North
+ORD002,2026-11-01,CUST002,PROD02,Mouse,Accessories,3,500,South
+ORD003,2026-11-02,CUST003,PROD03,Keyboard,Accessories,1,1200,East
+ORD004,2026-11-02,CUST004,PROD04,Monitor,Electronics,2,12000,West
+ORD005,2026-11-03,CUST005,PROD05,Desk,Furniture,1,8500,North
+ORD006,2026-11-03,CUST006,PROD06,Chair,Furniture,2,4500,South
+ORD007,2026-11-04,,PROD07,USB Cable,Accessories,5,200,East
+ORD008,2026-11-04,CUST008,PROD08,Headphones,Electronics,2,1800,West
+ORD009,2026-11-05,CUST009,PROD09,Webcam,Electronics,-1,2500,North
+ORD010,2026-11-05,CUST010,PROD10,Tablet,Electronics,1,22000,South
+ORD010,2026-11-05,CUST010,PROD10,Tablet,Electronics,1,22000,South
+ORD011,2026-11-06,CUST011,PROD11,,Furniture,2,3000,East
+ORD012,INVALID_DATE,CUST012,PROD12,Printer,Electronics,1,9500,West
+ORD013,2026-11-07,CUST013,PROD13,Smartphone,Electronics,2,18000,North
